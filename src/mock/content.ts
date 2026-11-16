@@ -77,6 +77,7 @@ export const content = {
     ],
     projectsTitle: 'What I’ve worked on',
     view: 'Explore project',
+    soon: 'Soon',
     projects: [
       {
         name: 'PIK',
@@ -179,6 +180,14 @@ export const content = {
           },
           label: 'ShareAny demo: a link turns into a video in a Telegram chat',
         },
+      },
+      {
+        name: 'Sumnio',
+        type: 'macOS app · AI reader',
+        soon: true,
+        desc: 'A calm reader for macOS: Telegram channels, YouTube and websites in one feed. AI modes filter posts by meaning, such as “Good news” or “No ads”, and an evening digest sums up the day. Native SwiftUI app with Telegram via TDLib and a Go server for accounts, sync and AI.',
+        tags: ['Swift', 'SwiftUI', 'TDLib', 'Go', 'LLM', 'Docker'],
+        logo: '/projects/sumnio.png',
       },
     ],
     stackTitle: 'Technical skills',
@@ -288,6 +297,7 @@ export const content = {
     ],
     projectsTitle: 'Над чем работал',
     view: 'Открыть проект',
+    soon: 'Скоро',
     projects: [
       {
         name: 'ПИК',
@@ -390,6 +400,14 @@ export const content = {
           },
           label: 'Демо ShareAny: ссылка превращается в видео в чате Telegram',
         },
+      },
+      {
+        name: 'Sumnio',
+        type: 'macOS-приложение · AI-читалка',
+        soon: true,
+        desc: 'Спокойная читалка для macOS: каналы Telegram, YouTube и сайты в одной ленте. AI-режимы фильтруют посты по смыслу, например «Хорошие новости» или «Без рекламы», а вечером приходит сводка дня. Нативное приложение на SwiftUI, Telegram через TDLib и сервер на Go для аккаунтов, синхронизации и AI.',
+        tags: ['Swift', 'SwiftUI', 'TDLib', 'Go', 'LLM', 'Docker'],
+        logo: '/projects/sumnio.png',
       },
     ],
     stackTitle: 'Технические навыки',

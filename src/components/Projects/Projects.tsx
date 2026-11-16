@@ -59,7 +59,7 @@ export function Projects({
       <div className={`projects${personal ? ' projects-personal' : ''}`}>
         {projects.map((p) => (
           <article
-            className={`project${'video' in p && p.video ? ' project-with-video' : ''}`}
+            className={`project${'video' in p && p.video ? ' project-with-video' : ''}${'soon' in p && p.soon ? ' project-soon' : ''}`}
             key={p.name}
           >
             {'video' in p && p.video && <ProjectVideo video={p.video} />}
@@ -78,7 +78,14 @@ export function Projects({
                 )}
                 <div>
                   <span className="small-mono">{p.type}</span>
-                  <h3>{p.name}</h3>
+                  <h3>
+                    {p.name}
+                    {'soon' in p && p.soon && (
+                      <span className="project-badge">
+                        {localizedContent.soon}
+                      </span>
+                    )}
+                  </h3>
                 </div>
               </div>
               <p>{p.desc}</p>

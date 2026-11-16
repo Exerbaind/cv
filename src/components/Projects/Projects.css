@@ -175,6 +175,29 @@
   }
 }
 
+.project-soon {
+  border-style: dashed;
+  background: transparent;
+}
+.project-soon .project-logo {
+  filter: saturate(0.6);
+  opacity: 0.75;
+}
+.project-badge {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 3px 7px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font:
+    500 9px ui-monospace,
+    monospace;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  vertical-align: middle;
+  color: var(--muted);
+}
+
 @media print {
   .project-with-video {
     flex-direction: column;
