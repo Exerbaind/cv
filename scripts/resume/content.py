@@ -39,7 +39,7 @@ EN = {
          'SSR, SEO, mobile-first'),
         ('Web3 and Telegram', 'Telegram Mini Apps, Telegram Bot API, TON, TonConnect, NFT, smart contract integration'),
         ('Backend', 'NestJS, BFF, Python (aiogram), PostgreSQL (basic), SQLite, Go (reading and understanding code)'),
-        ('Infrastructure', 'Git, GitHub, GitLab, CI/CD (GitHub Actions), Docker, Sentry, Vercel, DigitalOcean'),
+        ('Infrastructure', 'Git, GitHub, GitLab, CI/CD (GitHub Actions), Docker, Sentry, Playwright (e2e tests), Vercel, DigitalOcean'),
         ('AI tools', 'Claude Code, OpenAI Codex (code analysis, finding bottlenecks, bug fixes, features); '
          'Pen.dev (interface design)'),
     ],
@@ -70,18 +70,21 @@ EN = {
                 ('Sticker Pack', 'NFT sticker marketplace in Telegram, up to 200–300k weekly active users. 40+ collections from major '
                  'partners and 100+ from users, about 50 of them minted as NFTs on TON. Built timed collection '
                  'launches, sales mechanics, purchases, transfers, minting and burning; launches peaked at 10,000+ '
-                 'purchases per second, with 5,000–10,000 stickers selling out in 10–30 seconds. t.me/sticker_bot'),
+                 'purchases per second, with 5,000–10,000 stickers selling out in 10–30 seconds. Covered key '
+                 'purchase and launch flows with Playwright e2e tests. t.me/sticker_bot'),
                 ('Not Games', 'Telegram gaming platform from the creators of Notcoin, up to 200–300k weekly active users: shared player '
                  'profile, achievements, cross-game inventory and an internal marketplace. Developed achievements, '
                  'items, marketplace and profile customization. t.me/notgames_bot'),
                 ('Earn', 'token distribution campaigns, ~100k users. Built the entire frontend, including real-time '
-                 'reward calculation on the client. t.me/earn'),
+                 'reward calculation on the client; set up Playwright e2e tests. t.me/earn'),
                 ('Void Game', 'multiplayer game on Not Games (React, WebSocket). Took over the frontend as the sole '
                  'developer and launched a new season: skins, new rewards and new game modes. t.me/VoidNotHereBot'),
                 ('Access Tool', 'open-source service controlling access to private Telegram groups and channels '
                  'through digital assets. Built the entire frontend. github.com/OpenBuilders/access-tool'),
                 ('Community', 'task and campaign platform connecting projects and users in Telegram and TON. Added '
                  'new task types, paid tasks, navigation and filtering, and redesigned the interface.'),
+                ('Open Builders website', 'company landing page. Built it on my own: a hero with a phone mockup '
+                 'cycling through screens of the team’s apps and a showcase of its products. openbuilders.xyz'),
             ],
         },
         {
@@ -172,7 +175,7 @@ RU = {
          'SSR, SEO, mobile-first'),
         ('Web3 и Telegram', 'Telegram Mini Apps, Telegram Bot API, TON, TonConnect, NFT, интеграция смарт-контрактов'),
         ('Backend', 'NestJS, BFF, Python (aiogram), PostgreSQL (базовый уровень), SQLite, Go (чтение и разбор кода)'),
-        ('Инфраструктура', 'Git, GitHub, GitLab, CI/CD (GitHub Actions), Docker, Sentry, Vercel, DigitalOcean'),
+        ('Инфраструктура', 'Git, GitHub, GitLab, CI/CD (GitHub Actions), Docker, Sentry, Playwright (e2e-тесты), Vercel, DigitalOcean'),
         ('AI-инструменты', 'Claude Code, OpenAI Codex (анализ кода, поиск узких мест, исправление багов, фичи); '
          'Pen.dev (дизайн интерфейсов)'),
     ],
@@ -203,12 +206,13 @@ RU = {
                 ('Sticker Pack', 'NFT-маркетплейс стикеров в Telegram, до 200–300 тыс. WAU. 40+ коллекций от '
                  'крупных партнёров и 100+ от пользователей, около 50 выпущены как NFT в TON. Разрабатывал запуски '
                  'коллекций по расписанию, механики продаж, покупку, передачу, минтинг и сжигание; на запусках — '
-                 'пики 10 000+ покупок в секунду, 5–10 тыс. стикеров раскупались за 10–30 секунд. t.me/sticker_bot'),
+                 'пики 10 000+ покупок в секунду, 5–10 тыс. стикеров раскупались за 10–30 секунд. Покрыл '
+                 'ключевые сценарии покупки и запусков e2e-тестами на Playwright. t.me/sticker_bot'),
                 ('Not Games', 'игровая платформа в Telegram от создателей Notcoin, до 200–300 тыс. WAU: единый '
                  'профиль игрока, достижения, общий инвентарь для нескольких игр, внутренний маркетплейс. '
                  'Разрабатывал достижения, предметы, маркетплейс и кастомизацию профиля. t.me/notgames_bot'),
                 ('Earn', 'кампании распределения токенов, ~100 тыс. пользователей. Frontend разработал полностью, '
-                 'включая расчёт наград в реальном времени на клиенте. t.me/earn'),
+                 'включая расчёт наград в реальном времени на клиенте; настроил e2e-тесты на Playwright. t.me/earn'),
                 ('Void Game', 'многопользовательская игра на платформе Not Games (React, WebSocket). Принял frontend '
                  'как единственный разработчик и запустил новый сезон: скины, новые награды и игровые режимы. '
                  't.me/VoidNotHereBot'),
@@ -216,6 +220,8 @@ RU = {
                  'активам. Frontend разработал полностью самостоятельно. github.com/OpenBuilders/access-tool'),
                 ('Community', 'платформа заданий и кампаний, которая связывает проекты и пользователей в Telegram '
                  'и TON. Добавил новые типы и платные задания, навигацию и фильтрацию, выполнил редизайн.'),
+                ('Сайт Open Builders', 'лендинг компании. Собрал самостоятельно: первый экран с мокапом телефона, '
+                 'где сменяются экраны приложений команды, и витрина продуктов. openbuilders.xyz'),
             ],
         },
         {

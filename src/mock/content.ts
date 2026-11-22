@@ -34,7 +34,7 @@ export const content = {
           'Initiated and built a React/TypeScript UI kit with reusable components, theming and Storybook. Published it as an npm package and introduced it into Collab Tool.',
           'Owned frontend delivery for several applications from scratch: architecture, interfaces and state management. Moved load-heavy logic to the client when backend capacity was limited, such as real-time reward calculation in Earn.',
           'Reviewed code and colleagues’ technical decisions. Adapted existing applications to changes in business models.',
-          'Integrated TON wallets and smart contracts, including direct on-chain interactions without a backend API. Built the Telegram Tools ecosystem landing page.',
+          'Integrated TON wallets and smart contracts, including direct on-chain interactions without a backend API. Built the Telegram Tools ecosystem landing page and the Open Builders company website.',
         ],
       },
       {
@@ -90,8 +90,15 @@ export const content = {
       {
         name: 'Sticker Pack',
         type: 'Stickers marketplace',
-        desc: 'An NFT sticker marketplace with up to 200–300k weekly active users: 40+ collections from major partners and 100+ from users. Developed timed collection launches, sales mechanics, purchases, transfers, minting and burning. Launches peaked at 10,000+ purchases per second, with 5,000–10,000 stickers selling out in 10–30 seconds.',
-        tags: ['React', 'TypeScript', 'Zustand', 'TON', 'Lightweight Charts'],
+        desc: 'An NFT sticker marketplace with up to 200–300k weekly active users: 40+ collections from major partners and 100+ from users. Developed timed collection launches, sales mechanics, purchases, transfers, minting and burning. Launches peaked at 10,000+ purchases per second, with 5,000–10,000 stickers selling out in 10–30 seconds. Covered key purchase and launch flows with Playwright end-to-end tests.',
+        tags: [
+          'React',
+          'TypeScript',
+          'Zustand',
+          'TON',
+          'Lightweight Charts',
+          'Playwright',
+        ],
         url: 'https://t.me/sticker_bot',
         logo: '/projects/sticker-pack.jpg',
       },
@@ -123,8 +130,8 @@ export const content = {
       {
         name: 'Earn',
         type: 'Token distribution campaigns',
-        desc: 'Token distribution campaigns in Telegram with ~100k users. Built the entire frontend, including real-time reward calculation on the client.',
-        tags: ['React', 'TypeScript', 'Telegram Mini Apps'],
+        desc: 'Token distribution campaigns in Telegram with ~100k users. Built the entire frontend, including real-time reward calculation on the client. Set up Playwright end-to-end tests.',
+        tags: ['React', 'TypeScript', 'Telegram Mini Apps', 'Playwright'],
         url: 'https://t.me/earn',
         logo: '/projects/earn.jpg',
       },
@@ -135,6 +142,14 @@ export const content = {
         tags: ['React', 'TypeScript', 'Telegram Mini Apps', 'TON'],
         url: 'https://t.me/community_bot',
         logo: '/projects/community.jpg',
+      },
+      {
+        name: 'Open Builders',
+        type: 'Company landing page',
+        desc: 'The Open Builders website, “The Gateway to The Open Network”. Built the landing page on my own: a hero with a phone mockup that cycles through screens of the team’s apps, and a showcase of products from Notcoin and Sticker Pack to Not Games.',
+        tags: ['React', 'TypeScript', 'Animations', 'Responsive layout'],
+        url: 'https://openbuilders.xyz/',
+        logo: '/projects/open-builders.png',
       },
       {
         name: 'React UI Kit',
@@ -253,7 +268,7 @@ export const content = {
           'Инициировал и разработал React/TypeScript UI Kit: переиспользуемые компоненты, темизация, Storybook и публикация npm-пакета. Внедрил библиотеку в Collab Tool.',
           'Самостоятельно создавал frontend нескольких приложений с нуля: архитектуру, интерфейсы и управление состоянием. Переносил нагруженную логику на клиент, когда мощностей backend не хватало, например расчёт наград в реальном времени в Earn.',
           'Проводил code review и оценивал технические решения коллег. Перерабатывал существующие приложения при смене бизнес-модели.',
-          'Интегрировал TON, кошельки и смарт-контракты, в том числе прямое взаимодействие с блокчейном без backend API. Разработал лендинг экосистемы Telegram Tools.',
+          'Интегрировал TON, кошельки и смарт-контракты, в том числе прямое взаимодействие с блокчейном без backend API. Разработал лендинг экосистемы Telegram Tools и сайт компании Open Builders.',
         ],
       },
       {
@@ -310,8 +325,15 @@ export const content = {
       {
         name: 'Sticker Pack',
         type: 'Маркетплейс стикеров',
-        desc: 'NFT-маркетплейс стикеров с аудиторией до 200–300 тыс. WAU: 40+ коллекций от крупных партнёров и 100+ от пользователей. Разрабатывал запуски коллекций по расписанию, механики продаж, покупку, передачу, минтинг и сжигание. На запусках — пики 10 000+ покупок в секунду, 5–10 тыс. стикеров раскупались за 10–30 секунд.',
-        tags: ['React', 'TypeScript', 'Zustand', 'TON', 'Lightweight Charts'],
+        desc: 'NFT-маркетплейс стикеров с аудиторией до 200–300 тыс. WAU: 40+ коллекций от крупных партнёров и 100+ от пользователей. Разрабатывал запуски коллекций по расписанию, механики продаж, покупку, передачу, минтинг и сжигание. На запусках — пики 10 000+ покупок в секунду, 5–10 тыс. стикеров раскупались за 10–30 секунд. Покрыл ключевые сценарии покупки и запусков e2e-тестами на Playwright.',
+        tags: [
+          'React',
+          'TypeScript',
+          'Zustand',
+          'TON',
+          'Lightweight Charts',
+          'Playwright',
+        ],
         url: 'https://t.me/sticker_bot',
         logo: '/projects/sticker-pack.jpg',
       },
@@ -343,8 +365,8 @@ export const content = {
       {
         name: 'Earn',
         type: 'Кампании распределения токенов',
-        desc: 'Кампании распределения токенов в Telegram, ~100 тыс. пользователей. Полностью разработал frontend, включая расчёт наград в реальном времени на клиенте.',
-        tags: ['React', 'TypeScript', 'Telegram Mini Apps'],
+        desc: 'Кампании распределения токенов в Telegram, ~100 тыс. пользователей. Полностью разработал frontend, включая расчёт наград в реальном времени на клиенте. Настроил e2e-тесты на Playwright.',
+        tags: ['React', 'TypeScript', 'Telegram Mini Apps', 'Playwright'],
         url: 'https://t.me/earn',
         logo: '/projects/earn.jpg',
       },
@@ -355,6 +377,14 @@ export const content = {
         tags: ['React', 'TypeScript', 'Telegram Mini Apps', 'TON'],
         url: 'https://t.me/community_bot',
         logo: '/projects/community.jpg',
+      },
+      {
+        name: 'Open Builders',
+        type: 'Лендинг компании',
+        desc: 'Сайт Open Builders — «The Gateway to The Open Network». Самостоятельно собрал лендинг: первый экран с мокапом телефона, где сменяются экраны приложений команды, и витрина продуктов — от Notcoin и Sticker Pack до Not Games.',
+        tags: ['React', 'TypeScript', 'Animations', 'Responsive layout'],
+        url: 'https://openbuilders.xyz/',
+        logo: '/projects/open-builders.png',
       },
       {
         name: 'React UI Kit',
@@ -468,6 +498,7 @@ export const stack = [
   [
     'Git',
     'GitHub',
+    'Playwright',
     'Vercel',
     'DigitalOcean',
     'Claude Code',
