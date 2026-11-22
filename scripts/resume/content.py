@@ -33,8 +33,8 @@ EN = {
         'feature work. Open to frontend, Telegram/Web3 and AI-assisted fullstack roles.'
     ),
     'skills': [
-        ('Frontend', 'JavaScript, TypeScript, React, Next.js, Vite, HTML5, CSS3, SCSS, CSS Modules, Tailwind CSS'),
-        ('State and data', 'Zustand, Redux Toolkit, TanStack Query, REST API, WebSocket'),
+        ('Frontend', 'JavaScript, TypeScript, React, Next.js, Vue.js, Vite, HTML5, CSS3, SCSS, CSS Modules, Tailwind CSS'),
+        ('State and data', 'Zustand, Redux Toolkit, Pinia, TanStack Query, REST API, WebSocket'),
         ('Architecture and UI', 'component architecture, micro-frontends, shared npm packages, UI Kit, Storybook, '
          'SSR, SEO, mobile-first'),
         ('Web3 and Telegram', 'Telegram Mini Apps, Telegram Bot API, TON, TonConnect, NFT, smart contract integration'),
@@ -169,8 +169,8 @@ RU = {
         'и fullstack-позиции с использованием AI.'
     ),
     'skills': [
-        ('Frontend', 'JavaScript, TypeScript, React, Next.js, Vite, HTML5, CSS3, SCSS, CSS Modules, Tailwind CSS'),
-        ('Состояние и данные', 'Zustand, Redux Toolkit, TanStack Query, REST API, WebSocket'),
+        ('Frontend', 'JavaScript, TypeScript, React, Next.js, Vue.js, Vite, HTML5, CSS3, SCSS, CSS Modules, Tailwind CSS'),
+        ('Состояние и данные', 'Zustand, Redux Toolkit, Pinia, TanStack Query, REST API, WebSocket'),
         ('Архитектура и UI', 'компонентная архитектура, микрофронтенды, общие npm-пакеты, UI Kit, Storybook, '
          'SSR, SEO, mobile-first'),
         ('Web3 и Telegram', 'Telegram Mini Apps, Telegram Bot API, TON, TonConnect, NFT, интеграция смарт-контрактов'),
