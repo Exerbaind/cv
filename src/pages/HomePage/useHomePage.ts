@@ -24,7 +24,18 @@ export function useHomePage() {
   const localizedContent = content[lang]
   useEffect(() => {
     document.documentElement.lang = lang
-  }, [lang])
+    const title = `${localizedContent.name} — ${localizedContent.role}`
+    document.title = title
+    document
+      .querySelector('meta[name="description"]')
+      ?.setAttribute('content', localizedContent.seoDescription)
+    document
+      .querySelector('meta[property="og:title"]')
+      ?.setAttribute('content', title)
+    document
+      .querySelector('meta[property="og:description"]')
+      ?.setAttribute('content', localizedContent.seoDescription)
+  }, [lang, localizedContent])
   useEffect(() => {
     const onPopState = () => {
       void changeLanguage(

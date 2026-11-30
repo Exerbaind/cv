@@ -9,7 +9,7 @@ EN = {
     'lang': 'en',
     'file': 'resume-en.pdf',
     'name': 'Dmitry Shamal',
-    'role': 'Senior Frontend Developer · React, TypeScript, Telegram Mini Apps',
+    'role': 'Senior Frontend / Fullstack Developer',
     'contacts': [
         'Saint Petersburg, Russia (UTC+3)',
         'Remote, office or relocation',
@@ -25,12 +25,12 @@ EN = {
         'education': 'Education and languages',
     },
     'profile': (
-        'Frontend developer with 7+ years of commercial experience in React and TypeScript. Built Telegram '
-        'Mini Apps with up to 200–300k weekly active users, including an NFT sticker marketplace that handled 10,000+ purchases '
-        'per second at collection launches. Take products from architecture to release, work in small teams '
-        'with cross-review, and go beyond the frontend when needed: BFF on NestJS and Go, Python bots, '
-        'Docker and CI/CD. Use AI tools (Claude Code, OpenAI Codex) daily for code analysis, debugging and '
-        'feature work. Open to frontend, Telegram/Web3 and AI-assisted fullstack roles.'
+        'I have 7+ years of commercial frontend experience with React and TypeScript. I build Telegram '
+        'Mini Apps with up to 200–300k weekly active users. I built applications from scratch and took over '
+        'existing products, including the frontend of a multiplayer game before a new season launch. '
+        'I build Go APIs and Python bots for personal projects, work with NestJS and have basic PostgreSQL skills. '
+        'I integrate LLMs for content search, filtering and digests. I use AI agents Claude Code and OpenAI Codex '
+        'to explore code, debug and develop features.'
     ),
     'skills': [
         ('Frontend', 'JavaScript, TypeScript, React, Next.js, Vue.js, Vite, HTML5, CSS3, SCSS, CSS Modules, Tailwind CSS'),
@@ -38,9 +38,9 @@ EN = {
         ('Architecture and UI', 'component architecture, micro-frontends, shared npm packages, UI Kit, Storybook, '
          'SSR, SEO, mobile-first'),
         ('Web3 and Telegram', 'Telegram Mini Apps, Telegram Bot API, TON, TonConnect, NFT, smart contract integration'),
-        ('Backend', 'NestJS, BFF, Python (aiogram), PostgreSQL (basic), SQLite, Go (reading and understanding code)'),
+        ('Additional backend skills', 'NestJS, BFF, Go, Python (aiogram), SQL, SQLite, PostgreSQL (basic)'),
         ('Infrastructure', 'Git, GitHub, GitLab, CI/CD (GitHub Actions), Docker, Sentry, Playwright (e2e tests), Vercel, DigitalOcean'),
-        ('AI tools', 'Claude Code, OpenAI Codex (code analysis, finding bottlenecks, bug fixes, features); '
+        ('AI / LLM', 'LLM features in personal projects. AI agents: Claude Code, OpenAI Codex (code analysis, debugging, features). '
          'Pen.dev (interface design)'),
     ],
     'key_projects': 'Key projects:',
@@ -54,8 +54,8 @@ EN = {
                 'of 2–3 frontend developers or sole frontend developer, depending on the product.'
             ),
             'bullets': [
-                'Built the frontend of several applications from scratch: architecture, interfaces and state '
-                'management; shipped under tight deadlines for scheduled public launches.',
+                'Built the frontend of several applications from scratch, including architecture and state management. '
+                'Worked across multiple projects and shipped in time for scheduled public launches.',
                 'Moved load-heavy logic to the client when backend capacity was limited: in Earn, real-time '
                 'per-second reward calculation based on leaderboard position and wallet token balance.',
                 'Integrated TON wallets and smart contracts, including direct on-chain interactions without a '
@@ -67,10 +67,10 @@ EN = {
                 'adopted in Collab Tool. github.com/OpenBuilders/ui-kit-public',
             ],
             'projects': [
-                ('Sticker Pack', 'NFT sticker marketplace in Telegram, up to 200–300k weekly active users. 40+ collections from major '
+                ('Sticker Pack', 'Marketplace for Telegram stickers that can later be minted as NFTs, up to 200–300k weekly active users. 40+ collections from major '
                  'partners and 100+ from users, about 50 of them minted as NFTs on TON. Built timed collection '
                  'launches, sales mechanics, purchases, transfers, minting and burning; launches peaked at 10,000+ '
-                 'purchases per second, with 5,000–10,000 stickers selling out in 10–30 seconds. Covered key '
+                 'purchase requests per second, with 5,000–10,000 stickers selling out in 10–30 seconds. Covered key '
                  'purchase and launch flows with Playwright e2e tests. t.me/sticker_bot'),
                 ('Not Games', 'Telegram gaming platform from the creators of Notcoin, up to 200–300k weekly active users: shared player '
                  'profile, achievements, cross-game inventory and an internal marketplace. Developed achievements, '
@@ -124,12 +124,14 @@ EN = {
         },
     ],
     'personal': [
-        ('ShareAny', 'Telegram bot that turns links to Reels, Shorts and posts into native video or photos in any '
-         'chat (inline mode). Python, aiogram, yt-dlp; SQLite cache of Telegram file_id for instant resends, '
-         'per-user rate limiting, Docker, auto-deploy via GitHub Actions with a healthcheck. Built with Claude '
-         'Code. t.me/shareany_bot'),
-        ('Vecherly', 'AI recommendations for films, series and videos across platforms: search by title, ask the AI '
+        ('ShareAny', 'Built a Python/aiogram bot that downloads media from links and sends it to Telegram chats, '
+         'including via inline mode. Added a SQLite cache of file_id, per-user rate limits and Docker deployment '
+         'via GitHub Actions with a healthcheck. Built with Claude Code. t.me/shareany_bot'),
+        ('Vecherly', 'AI-powered media search and recommendations for films, series and videos across platforms: search by title, ask the AI '
          'assistant or get a random pick. React, TypeScript, Go, PWA. vecherly.online'),
+        ('Sumnio (in development)', 'Reader combining Telegram, YouTube and websites. Built a Go HTTP API with '
+         'authentication, source sync and SQLite storage. Integrated DeepSeek for post classification, filtering '
+         'and digests, with result caching and token usage tracking. Vue 3, TypeScript, PWA.'),
     ],
     'education': [
         ('Saint Petersburg State University of Aerospace Instrumentation (SUAI)', '2015 – 2019',
@@ -144,7 +146,7 @@ RU = {
     'lang': 'ru',
     'file': 'resume-ru.pdf',
     'name': 'Дмитрий Шамаль',
-    'role': 'Senior Frontend Developer · React, TypeScript, Telegram Mini Apps',
+    'role': 'Senior Frontend / Fullstack Developer',
     'contacts': [
         'Санкт-Петербург (МСК)',
         'Удалёнка, офис или релокация',
@@ -160,13 +162,13 @@ RU = {
         'education': 'Образование и языки',
     },
     'profile': (
-        'Frontend-разработчик с 7+ годами коммерческого опыта на React и TypeScript. Разрабатывал Telegram '
-        'Mini Apps с аудиторией до 200–300 тыс. активных пользователей в неделю, в том числе NFT-маркетплейс стикеров с пиками '
-        '10 000+ покупок в секунду на запусках коллекций. Веду продукт от архитектуры до релиза, работаю '
-        'в небольших командах с перекрёстным ревью и при необходимости выхожу за пределы frontend: BFF на '
-        'NestJS и Go, боты на Python, Docker и CI/CD. Каждый день использую AI-инструменты (Claude Code, '
-        'OpenAI Codex) для анализа кода, отладки и разработки фич. Рассматриваю frontend, Telegram/Web3 '
-        'и fullstack-позиции с использованием AI.'
+        'Больше 7 лет коммерческого опыта во frontend на React и TypeScript. Разрабатываю Telegram '
+        'Mini Apps с аудиторией до 200–300 тыс. активных пользователей в неделю. Создавал приложения '
+        'с нуля и продолжал работу над существующими продуктами, в том числе принял frontend '
+        'многопользовательской игры перед запуском нового сезона. В своих проектах разрабатываю Go API '
+        'и Python-ботов, подключаю LLM для поиска контента, фильтрации '
+        'и сводок. AI-агенты Claude Code и OpenAI Codex помогают разбираться в коде, исправлять ошибки '
+        'и разрабатывать фичи.'
     ),
     'skills': [
         ('Frontend', 'JavaScript, TypeScript, React, Next.js, Vue.js, Vite, HTML5, CSS3, SCSS, CSS Modules, Tailwind CSS'),
@@ -174,9 +176,9 @@ RU = {
         ('Архитектура и UI', 'компонентная архитектура, микрофронтенды, общие npm-пакеты, UI Kit, Storybook, '
          'SSR, SEO, mobile-first'),
         ('Web3 и Telegram', 'Telegram Mini Apps, Telegram Bot API, TON, TonConnect, NFT, интеграция смарт-контрактов'),
-        ('Backend', 'NestJS, BFF, Python (aiogram), PostgreSQL (базовый уровень), SQLite, Go (чтение и разбор кода)'),
+        ('Backend (дополнительно)', 'NestJS, BFF, Go, Python (aiogram), SQL, SQLite, PostgreSQL (базовый уровень)'),
         ('Инфраструктура', 'Git, GitHub, GitLab, CI/CD (GitHub Actions), Docker, Sentry, Playwright (e2e-тесты), Vercel, DigitalOcean'),
-        ('AI-инструменты', 'Claude Code, OpenAI Codex (анализ кода, поиск узких мест, исправление багов, фичи); '
+        ('AI / LLM', 'LLM в собственных проектах. AI-агенты: Claude Code, OpenAI Codex (разбор кода, отладка, фичи). '
          'Pen.dev (дизайн интерфейсов)'),
     ],
     'key_projects': 'Ключевые проекты:',
@@ -187,26 +189,26 @@ RU = {
             'dates': 'май 2024 – настоящее время',
             'summary': (
                 'Telegram Mini Apps в экосистеме TON с аудиторией до 200–300 тыс. активных пользователей в неделю (WAU по статистике Telegram). В зависимости '
-                'от проекта — лид frontend-команды из 2–3 разработчиков или единственный frontend-разработчик.'
+                'от проекта руковожу frontend-командой из 2–3 человек или работаю единственным frontend-разработчиком.'
             ),
             'bullets': [
-                'Разрабатывал frontend нескольких приложений с нуля: архитектура, интерфейсы, управление состоянием; '
-                'выпускал продукты в сжатые сроки к анонсированным публичным запускам.',
-                'Переносил нагруженную логику на клиент, когда мощностей backend не хватало: в Earn — расчёт '
+                'Самостоятельно разрабатывал frontend нескольких приложений с нуля: архитектуру, интерфейсы, '
+                'управление состоянием. Работал над несколькими проектами и выпускал их к публичным запускам.',
+                'Переносил нагруженную логику на клиент, когда мощностей backend не хватало. В Earn реализовал расчёт '
                 'награды каждую секунду в зависимости от места в рейтинге и баланса токенов в кошельке.',
                 'Интегрировал TON-кошельки и смарт-контракты, в том числе прямое взаимодействие с блокчейном '
                 'без backend API.',
                 'Ревьюил merge requests во frontend-команде; перерабатывал приложения при смене бизнес-модели.',
-                'Работал с BFF Not Games и его переводом с NestJS на Go. В ежедневной работе — CI-пайплайны '
+                'Работал с BFF Not Games и его переводом с NestJS на Go. Использовал CI-пайплайны '
                 'и мониторинг ошибок в Sentry.',
                 'Инициировал React/TypeScript UI Kit с темизацией и Storybook, опубликовал npm-пакет, внедрил '
                 'в Collab Tool. github.com/OpenBuilders/ui-kit-public',
             ],
             'projects': [
-                ('Sticker Pack', 'NFT-маркетплейс стикеров в Telegram, до 200–300 тыс. WAU. 40+ коллекций от '
+                ('Sticker Pack', 'Маркетплейс Telegram-стикеров с возможностью последующего минта в NFT, до 200–300 тыс. WAU. 40+ коллекций от '
                  'крупных партнёров и 100+ от пользователей, около 50 выпущены как NFT в TON. Разрабатывал запуски '
                  'коллекций по расписанию, механики продаж, покупку, передачу, минтинг и сжигание; на запусках — '
-                 'пики 10 000+ покупок в секунду, 5–10 тыс. стикеров раскупались за 10–30 секунд. Покрыл '
+                 'пики 10 000+ запросов на покупку в секунду, 5–10 тыс. стикеров раскупались за 10–30 секунд. Покрыл '
                  'ключевые сценарии покупки и запусков e2e-тестами на Playwright. t.me/sticker_bot'),
                 ('Not Games', 'игровая платформа в Telegram от создателей Notcoin, до 200–300 тыс. WAU: единый '
                  'профиль игрока, достижения, общий инвентарь для нескольких игр, внутренний маркетплейс. '
@@ -261,12 +263,14 @@ RU = {
         },
     ],
     'personal': [
-        ('ShareAny', 'Telegram-бот: ссылка на рилс, шортс или пост превращается в видео или фото прямо в чате '
-         '(inline-режим). Python, aiogram, yt-dlp; кэш file_id в SQLite для мгновенной повторной отправки, '
-         'rate limiting, Docker, автодеплой через GitHub Actions с healthcheck. Разработан с Claude Code. '
-         't.me/shareany_bot'),
-        ('Vecherly', 'AI-подбор фильмов, сериалов и видео с разных площадок: поиск по названию, AI-ассистент '
+        ('ShareAny', 'Разработал бота на Python/aiogram для скачивания медиа по ссылкам и отправки в чаты Telegram, '
+         'в том числе через inline-режим. Добавил кэш file_id в SQLite, ограничения запросов и деплой в Docker '
+         'через GitHub Actions с healthcheck. Разработан с Claude Code. t.me/shareany_bot'),
+        ('Vecherly', 'AI-поиск медиа и подбор фильмов, сериалов и видео с разных платформ: поиск по названию, AI-ассистент '
          'или случайный выбор. React, TypeScript, Go, PWA. vecherly.online'),
+        ('Sumnio (в разработке)', 'Читалка с общей лентой Telegram, YouTube и сайтов. Разработал HTTP API на Go: '
+         'авторизацию, синхронизацию источников и хранение в SQLite. Подключил DeepSeek для классификации постов, '
+         'фильтрации и сводок, добавил кэш результатов и учёт токенов. Vue 3, TypeScript, PWA.'),
     ],
     'education': [
         ('ГУАП (Санкт-Петербургский государственный университет аэрокосмического приборостроения)', '2015 – 2019',

@@ -1,12 +1,14 @@
 export const content = {
   en: {
     name: 'Dmitry Shamal',
+    seoDescription:
+      'Dmitry Shamal — Senior Frontend / Fullstack Developer. 7+ years in frontend: React, TypeScript, Telegram Mini Apps. AI/LLM product integration; Go, Python, NestJS, SQL, PostgreSQL.',
     nav: ['Experience', 'Projects', 'Personal projects', 'Stack', 'Contact'],
-    role: 'Senior Frontend Developer',
+    role: 'Senior Frontend / Fullstack Developer',
     location: 'Saint Petersburg, Russia',
     headline: ['Building interfaces.', 'Growing products.'],
     intro:
-      'I work with React and TypeScript to build web applications and Telegram Mini Apps.',
+      'I build web products, bringing interfaces, backend logic and AI together into working applications.',
     email: 'Get in touch',
     cv: 'Download CV',
     cvHint: 'English · PDF',
@@ -16,7 +18,7 @@ export const content = {
       experience:
         'Over 7 years in frontend, working on property search, marketplaces and games.',
       approach:
-        'I take frontend from architecture to release, and help teams improve existing code. My work has also taken me into NestJS backends and reading Go code.',
+        'I take frontend from architecture to release and help teams improve existing code. I also build backend services in Go and Python for personal projects, work with NestJS and have basic PostgreSQL skills.',
       link: 'More about my experience',
     },
     exp: 'Professional experience',
@@ -32,7 +34,7 @@ export const content = {
           'Building Telegram Mini Apps across the TON ecosystem with up to 200–300k weekly active users. Frontend lead in a team of 2–3 or sole frontend developer, depending on the product.',
         bullets: [
           'Initiated and built a React/TypeScript UI kit with reusable components, theming and Storybook. Published it as an npm package and introduced it into Collab Tool.',
-          'Owned frontend delivery for several applications from scratch: architecture, interfaces and state management. Moved load-heavy logic to the client when backend capacity was limited, such as real-time reward calculation in Earn.',
+          'Built the frontend of several applications from scratch and took over development of existing products. Moved load-heavy logic to the client when backend capacity was limited, such as real-time reward calculation in Earn.',
           'Reviewed code and colleagues’ technical decisions. Adapted existing applications to changes in business models.',
           'Integrated TON wallets and smart contracts, including direct on-chain interactions without a backend API. Built the Telegram Tools ecosystem landing page and the Open Builders company website.',
         ],
@@ -90,7 +92,7 @@ export const content = {
       {
         name: 'Sticker Pack',
         type: 'Stickers marketplace',
-        desc: 'An NFT sticker marketplace with up to 200–300k weekly active users: 40+ collections from major partners and 100+ from users. Developed timed collection launches, sales mechanics, purchases, transfers, minting and burning. Launches peaked at 10,000+ purchases per second, with 5,000–10,000 stickers selling out in 10–30 seconds. Covered key purchase and launch flows with Playwright end-to-end tests.',
+        desc: 'A marketplace for Telegram stickers that can later be minted as NFTs, with up to 200–300k weekly active users: 40+ collections from major partners and 100+ from users. Developed timed collection launches, sales mechanics, purchases, transfers, minting and burning. Launches peaked at 10,000+ purchase requests per second, with 5,000–10,000 stickers selling out in 10–30 seconds. Covered key purchase and launch flows with Playwright end-to-end tests.',
         tags: [
           'React',
           'TypeScript',
@@ -165,7 +167,7 @@ export const content = {
       {
         name: 'Vecherly',
         type: 'AI watch recommendations',
-        desc: 'Find something to watch: films, series and videos across different platforms. Search by title, tell the AI assistant what you feel like watching, or let a random pick decide for you.',
+        desc: 'A service with AI-powered media search and recommendations for films, series and videos across platforms. Search by title, describe what you feel like watching to the AI assistant, or get a random pick.',
         tags: ['React', 'TypeScript', 'Go', 'Python (scripts)', 'PWA'],
         url: 'https://vecherly.online/',
         logo: '/projects/vecherly.svg',
@@ -173,7 +175,7 @@ export const content = {
       {
         name: 'ShareAny',
         type: 'Telegram bot',
-        desc: 'Send a link to a Reel, Short or post and get the video or photo right in the chat. Works in any chat via inline mode. Caches Telegram file_id for instant resends, limits requests per user, and deploys automatically from GitHub Actions with a healthcheck.',
+        desc: 'Built a Python/aiogram bot that downloads media from links and sends it to Telegram chats, including via inline mode. Added a SQLite cache of file_id for repeat sends, per-user rate limits and Docker deployment via GitHub Actions with a healthcheck.',
         tags: [
           'Python',
           'aiogram',
@@ -200,19 +202,19 @@ export const content = {
         name: 'Sumnio',
         type: 'Web app · AI reader',
         soon: true,
-        desc: 'A calm reader: Telegram channels, YouTube and websites in one feed. AI modes filter posts by meaning, such as “Good news” or “No ads”, and an evening digest sums up the day. A Vue 3 PWA with an offline cache in IndexedDB and a virtualized feed, plus a Go server for accounts, sync and AI.',
-        tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA', 'Go', 'LLM'],
+        desc: 'A reader combining Telegram, YouTube and websites. Built a Go HTTP API with authentication, source sync and SQLite storage. Integrated DeepSeek for post classification, filtering and daily digests, with result caching and token usage tracking. Vue 3 PWA with an IndexedDB offline cache and a virtualized feed.',
+        tags: ['Vue 3', 'TypeScript', 'PWA', 'Go', 'SQLite', 'DeepSeek', 'LLM'],
         logo: '/projects/sumnio.png',
       },
     ],
     stackTitle: 'Technical skills',
-    stackNote: 'Core frontend stack, integrations and supporting tools.',
+    stackNote: 'Frontend is my main focus. I also build backend services and integrate AI. I use Claude Code and OpenAI Codex to explore code, fix bugs and develop features.',
     groups: [
       'Frontend',
       'State & data',
       'Architecture & UI',
       'Web3 & Telegram',
-      'Beyond the frontend',
+      'Backend & AI',
       'Workflow',
     ],
     education: 'Education & languages',
@@ -224,7 +226,7 @@ export const content = {
       'Russian — native · English — B1, working proficiency: written communication, calls, technical documentation',
     contactTitle: 'Get in touch',
     contactText:
-      'For frontend roles and product development enquiries, contact me by email or Telegram.',
+      'For frontend, fullstack and AI product development opportunities, contact me by email or Telegram.',
     copy: 'Copy email',
     copied: 'Email copied',
     privacy: 'Analytics',
@@ -235,12 +237,14 @@ export const content = {
   },
   ru: {
     name: 'Дмитрий Шамаль',
+    seoDescription:
+      'Дмитрий Шамаль — Senior Frontend / Fullstack Developer. 7+ лет во frontend: React, TypeScript, Telegram Mini Apps. Интеграция AI/LLM в продукты; Go, Python, NestJS, SQL, PostgreSQL.',
     nav: ['Опыт', 'Проекты', 'Свои проекты', 'Стек', 'Контакты'],
-    role: 'Senior Frontend Developer',
+    role: 'Senior Frontend / Fullstack Developer',
     location: 'Санкт-Петербург, Россия',
     headline: ['Создаю интерфейсы.', 'Развиваю продукты.'],
     intro:
-      'Пишу на React и TypeScript. Делаю веб-приложения и Telegram Mini Apps.',
+      'Разрабатываю веб-продукты. Собираю интерфейсы, серверную логику и AI в работающие приложения.',
     email: 'Связаться',
     cv: 'Скачать резюме',
     cvHint: 'PDF на русском',
@@ -250,7 +254,7 @@ export const content = {
       experience:
         'Больше 7 лет во frontend. За это время работал над сервисами поиска жилья, маркетплейсами и играми.',
       approach:
-        'Беру на себя frontend от архитектуры до релиза, помогаю команде улучшать существующий код. По ходу работы приходилось заниматься и backend на NestJS, читать и разбирать код на Go.',
+        'Беру на себя frontend от архитектуры до релиза, помогаю команде улучшать существующий код. В своих проектах разрабатываю backend на Go и Python. Также работаю с NestJS, знаю основы PostgreSQL.',
       link: 'Подробнее об опыте',
     },
     exp: 'Опыт работы',
@@ -263,10 +267,10 @@ export const content = {
         dates: 'Май 2024 — настоящее время',
         tag: 'Сейчас',
         summary:
-          'Разрабатываю Telegram Mini Apps в экосистеме TON с аудиторией до 200–300 тыс. активных пользователей в неделю. В зависимости от продукта — лид frontend-команды из 2–3 человек или единственный frontend-разработчик.',
+          'Разрабатываю Telegram Mini Apps в экосистеме TON с аудиторией до 200–300 тыс. активных пользователей в неделю. В одних проектах руковожу frontend-командой из 2–3 человек, в других работаю единственным frontend-разработчиком.',
         bullets: [
           'Инициировал и разработал React/TypeScript UI Kit: переиспользуемые компоненты, темизация, Storybook и публикация npm-пакета. Внедрил библиотеку в Collab Tool.',
-          'Самостоятельно создавал frontend нескольких приложений с нуля: архитектуру, интерфейсы и управление состоянием. Переносил нагруженную логику на клиент, когда мощностей backend не хватало, например расчёт наград в реальном времени в Earn.',
+          'Самостоятельно разрабатывал frontend нескольких приложений с нуля и продолжал работу над существующими продуктами. Переносил нагруженную логику на клиент, когда мощностей backend не хватало, например расчёт наград в реальном времени в Earn.',
           'Проводил code review и оценивал технические решения коллег. Перерабатывал существующие приложения при смене бизнес-модели.',
           'Интегрировал TON, кошельки и смарт-контракты, в том числе прямое взаимодействие с блокчейном без backend API. Разработал лендинг экосистемы Telegram Tools и сайт компании Open Builders.',
         ],
@@ -325,7 +329,7 @@ export const content = {
       {
         name: 'Sticker Pack',
         type: 'Маркетплейс стикеров',
-        desc: 'NFT-маркетплейс стикеров с аудиторией до 200–300 тыс. WAU: 40+ коллекций от крупных партнёров и 100+ от пользователей. Разрабатывал запуски коллекций по расписанию, механики продаж, покупку, передачу, минтинг и сжигание. На запусках — пики 10 000+ покупок в секунду, 5–10 тыс. стикеров раскупались за 10–30 секунд. Покрыл ключевые сценарии покупки и запусков e2e-тестами на Playwright.',
+        desc: 'Маркетплейс Telegram-стикеров с возможностью последующего минта в NFT и аудиторией до 200–300 тыс. WAU: 40+ коллекций от крупных партнёров и 100+ от пользователей. Разрабатывал запуски коллекций по расписанию, механики продаж, покупку, передачу, минтинг и сжигание. На запусках — пики 10 000+ запросов на покупку в секунду, 5–10 тыс. стикеров раскупались за 10–30 секунд. Покрыл ключевые сценарии покупки и запусков e2e-тестами на Playwright.',
         tags: [
           'React',
           'TypeScript',
@@ -381,7 +385,7 @@ export const content = {
       {
         name: 'Open Builders',
         type: 'Лендинг компании',
-        desc: 'Сайт Open Builders — «The Gateway to The Open Network». Самостоятельно собрал лендинг: первый экран с мокапом телефона, где сменяются экраны приложений команды, и витрина продуктов — от Notcoin и Sticker Pack до Not Games.',
+        desc: 'Сайт Open Builders «The Gateway to The Open Network». Самостоятельно собрал лендинг: первый экран с мокапом телефона, где сменяются экраны приложений команды, и витрина продуктов от Notcoin и Sticker Pack до Not Games.',
         tags: ['React', 'TypeScript', 'Animations', 'Responsive layout'],
         url: 'https://openbuilders.xyz/',
         logo: '/projects/open-builders.png',
@@ -399,8 +403,8 @@ export const content = {
     personalProjects: [
       {
         name: 'Vecherly',
-        type: 'Что посмотреть — с помощью AI',
-        desc: 'Помогает найти, что посмотреть: фильмы, сериалы и видео с разных площадок. Можно искать по названию, рассказать AI-ассистенту, чего хочется, или довериться случайному выбору.',
+        type: 'AI-поиск и подбор контента',
+        desc: 'Сервис с AI-поиском медиа и подбором фильмов, сериалов и видео с разных платформ. Можно искать по названию, описать AI-ассистенту, чего хочется, или довериться случайному выбору.',
         tags: ['React', 'TypeScript', 'Go', 'Python (скрипты)'],
         url: 'https://vecherly.online/',
         logo: '/projects/vecherly.svg',
@@ -408,7 +412,7 @@ export const content = {
       {
         name: 'ShareAny',
         type: 'Telegram-бот',
-        desc: 'Отправляешь ссылку на рилс, шортс или пост — получаешь видео или фото прямо в чате. Работает в любом чате через inline-режим. Кэширует file_id для мгновенной повторной отправки, ограничивает частоту запросов и сам деплоится из GitHub Actions с проверкой healthcheck.',
+        desc: 'Разработал бота на Python/aiogram: скачивание медиа по ссылкам и отправка в чаты Telegram, в том числе через inline-режим. Добавил кэш file_id в SQLite для повторной отправки, ограничения запросов и деплой в Docker через GitHub Actions с healthcheck.',
         tags: [
           'Python',
           'aiogram',
@@ -435,19 +439,19 @@ export const content = {
         name: 'Sumnio',
         type: 'Веб-приложение · AI-читалка',
         soon: true,
-        desc: 'Спокойная читалка: каналы Telegram, YouTube и сайты в одной ленте. AI-режимы фильтруют посты по смыслу, например «Хорошие новости» или «Без рекламы», а вечером приходит сводка дня. PWA на Vue 3 с офлайн-кэшем в IndexedDB и виртуализированной лентой, сервер на Go для аккаунтов, синхронизации и AI.',
-        tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA', 'Go', 'LLM'],
+        desc: 'Читалка с общей лентой Telegram, YouTube и сайтов. Разработал HTTP API на Go: авторизацию, синхронизацию источников и хранение в SQLite. Подключил DeepSeek для классификации постов, фильтрации и сводок, добавил кэш результатов и учёт токенов. PWA на Vue 3 с офлайн-кэшем в IndexedDB и виртуализированной лентой.',
+        tags: ['Vue 3', 'TypeScript', 'PWA', 'Go', 'SQLite', 'DeepSeek', 'LLM'],
         logo: '/projects/sumnio.png',
       },
     ],
     stackTitle: 'Технические навыки',
-    stackNote: 'Основной frontend-стек, интеграции и инструменты разработки.',
+    stackNote: 'Основной опыт во frontend. Дополнительно разрабатываю backend и подключаю AI. Использую Claude Code и OpenAI Codex для разбора кода, исправления ошибок и разработки фич.',
     groups: [
       'Frontend',
       'Состояние и данные',
       'Архитектура и UI',
       'Web3 и Telegram',
-      'За пределами frontend',
+      'Backend и AI',
       'Рабочий процесс',
     ],
     education: 'Образование и языки',
@@ -458,7 +462,7 @@ export const content = {
       'Русский — родной · Английский — B1, рабочий уровень: переписка, созвоны, техническая документация',
     contactTitle: 'Связаться со мной',
     contactText:
-      'По предложениям о работе и разработке продуктов — пишите на почту или в Telegram.',
+      'По поводу frontend- и fullstack-вакансий и продуктов с AI пишите на почту или в Telegram.',
     copy: 'Скопировать email',
     copied: 'Email скопирован',
     privacy: 'Аналитика',
@@ -495,7 +499,15 @@ export const stack = [
     'NFT',
     'Smart contract integration',
   ],
-  ['NestJS', 'PostgreSQL · basics', 'Go · code reading'],
+  [
+    'Go',
+    'Python',
+    'NestJS',
+    'SQL',
+    'SQLite',
+    'PostgreSQL · basics',
+    'AI / LLM',
+  ],
   [
     'Git',
     'GitHub',

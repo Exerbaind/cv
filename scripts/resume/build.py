@@ -169,7 +169,7 @@ def build(r: dict, out_dir: Path) -> Path:
         str(path), pagesize=A4,
         leftMargin=15 * mm, rightMargin=15 * mm, topMargin=13 * mm, bottomMargin=12 * mm,
         title=f'{r["name"]} – {r["role"]}', author=r['name'], subject=r['role'],
-        keywords=', '.join(i.strip() for _, items in r['skills'][:4] for i in items.split(',')),
+        keywords=', '.join(i.strip() for _, items in r['skills'] for i in items.split(',')),
         creator='dsham.me', lang=r['lang'],
     )
     # SimpleDocTemplate's frame keeps 6pt padding on each side.
