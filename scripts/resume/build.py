@@ -10,6 +10,7 @@ document in the same order a person does.
 
 from __future__ import annotations
 
+import argparse
 import re
 import sys
 from pathlib import Path
@@ -25,6 +26,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
     HRFlowable,
     KeepTogether,
+    PageBreak,
     Paragraph,
     SimpleDocTemplate,
     Spacer,
@@ -33,7 +35,7 @@ from reportlab.platypus import (
 )
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from content import RESUMES  # noqa: E402
+from content import FULLSTACK_RESUMES, RESUMES  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -76,7 +78,7 @@ def rich(text: str) -> str:
 
 
 def styles() -> dict[str, ParagraphStyle]:
-    base = ParagraphStyle('base', fontName='Body', fontSize=8.8, leading=12.2, textColor=INK)
+    base = ParagraphStyle('base', fontName='Body', fontSize=10.4, leading=14.8, textColor=INK)
     return {
         'name': ParagraphStyle('name', base, fontName='Body-Bold', fontSize=21, leading=24),
         'role': ParagraphStyle('role', base, fontSize=11.5, leading=15, textColor=ACCENT, spaceBefore=1),
@@ -138,6 +140,8 @@ def story(r: dict, width: float) -> list:
 
     out += section(sec['experience'], s)
     for i, job in enumerate(r['jobs']):
+        if i == 1:
+            out.append(PageBreak())
         head = [
             Spacer(1, 6 if i else 0),
             heading_row(f'<b>{escape(job["company"])}</b> – {escape(job["role"])}', job['dates'], s, width),
@@ -178,10 +182,14 @@ def build(r: dict, out_dir: Path) -> Path:
 
 
 def main() -> None:
-    out_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'public'
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--fullstack', action='store_true', help='Build the additional RU/EN editions')
+    parser.add_argument('out_dir', nargs='?', type=Path)
+    args = parser.parse_args()
+    out_dir = args.out_dir or ROOT / ('resumes' if args.fullstack else 'public')
     out_dir.mkdir(parents=True, exist_ok=True)
     register_fonts()
-    for r in RESUMES:
+    for r in (FULLSTACK_RESUMES if args.fullstack else RESUMES):
         path = build(r, out_dir)
         print(f'{path.relative_to(ROOT) if path.is_relative_to(ROOT) else path}')
 

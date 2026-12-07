@@ -2,13 +2,13 @@ export const content = {
   en: {
     name: 'Dmitry Shamal',
     seoDescription:
-      'Dmitry Shamal — Senior Frontend / Fullstack Developer. 7+ years in frontend: React, TypeScript, Telegram Mini Apps. AI/LLM product integration; Go, Python, NestJS, SQL, PostgreSQL.',
+      'Dmitry Shamal — Senior Frontend Engineer. 7+ years building web products with React, TypeScript and Next.js. Frontend architecture, performance and technical leadership.',
     nav: ['Experience', 'Projects', 'Personal projects', 'Stack', 'Contact'],
-    role: 'Senior Frontend / Fullstack Developer',
+    role: 'Senior Frontend Engineer',
     location: 'Saint Petersburg, Russia',
     headline: ['Building interfaces.', 'Growing products.'],
     intro:
-      'I build web products, bringing interfaces, backend logic and AI together into working applications.',
+      'I build web products with React, TypeScript and Next.js. I design frontend architecture and take applications from their first components to public launch.',
     email: 'Get in touch',
     cv: 'Download CV',
     cvHint: 'English · PDF',
@@ -16,9 +16,9 @@ export const content = {
     aboutCard: {
       label: 'About me',
       experience:
-        'Over 7 years in frontend, working on property search, marketplaces and games.',
+        'I have 7+ years of professional frontend experience across property search at pik.ru, marketplaces and multiplayer games.',
       approach:
-        'I take frontend from architecture to release and help teams improve existing code. I also build backend services in Go and Python for personal projects, work with NestJS and have basic PostgreSQL skills.',
+        'Depending on the product, I led a team of 2–3 frontend developers or owned the entire frontend myself.',
       link: 'More about my experience',
     },
     exp: 'Professional experience',
@@ -27,53 +27,52 @@ export const content = {
     jobs: [
       {
         company: 'Open Builders',
-        role: 'Senior Frontend Developer',
-        dates: 'May 2024 — Present',
-        tag: 'Current',
+        role: 'Senior Frontend Engineer',
+        dates: 'May 2024 – Nov 2026',
+        tag: '',
         summary:
-          'Building Telegram Mini Apps across the TON ecosystem with up to 200–300k weekly active users. Frontend lead in a team of 2–3 or sole frontend developer, depending on the product.',
+          'Led teams of 2–3 frontend developers or owned the frontend independently. Built Telegram Mini Apps in the TON ecosystem, including products reaching 200–300k weekly active users.',
         bullets: [
-          'Initiated and built a React/TypeScript UI kit with reusable components, theming and Storybook. Published it as an npm package and introduced it into Collab Tool.',
-          'Built the frontend of several applications from scratch and took over development of existing products. Moved load-heavy logic to the client when backend capacity was limited, such as real-time reward calculation in Earn.',
-          'Reviewed code and colleagues’ technical decisions. Adapted existing applications to changes in business models.',
-          'Integrated TON wallets and smart contracts, including direct on-chain interactions without a backend API. Built the Telegram Tools ecosystem landing page and the Open Builders company website.',
-        ],
-      },
-      {
-        company: 'ORCA.codes',
-        role: 'Middle Frontend Developer',
-        dates: 'Nov 2023 — Mar 2024',
-        tag: 'Part-time',
-        summary: 'Frontend development for a dental equipment marketplace.',
-        bullets: [
-          'Built the marketplace interfaces and product functionality from scratch.',
+          'Built the frontend of several applications from scratch, including architecture and state management. Worked across multiple projects and shipped in time for scheduled public launches.',
+          'Initiated a React/TypeScript UI Kit with theming and Storybook, published as an npm package and adopted in Collab Tool.',
+          'Reviewed merge requests within the frontend team; reworked applications as business models changed.',
+          'Integrated TON wallets and smart contracts, including direct on-chain interactions without a backend API.',
+          'In Earn, built the entire frontend for a product with about 100,000 users. Moved per-second reward calculations to the client, using leaderboard position and wallet balance.',
         ],
       },
       {
         company: 'PIK Digital',
         role: 'Middle Frontend Developer',
-        dates: 'May 2021 — May 2024',
+        dates: 'May 2021 – May 2024',
         tag: '',
         summary:
-          'Worked on a large real estate platform for finding, comparing and buying homes.',
+          'Large real estate platform for finding, comparing and buying homes (pik.ru); frontend team of 5–6. React, Next.js, TypeScript, Redux.',
         bullets: [
-          'Contributed to the pik.ru redesign and expanded customer tools for choosing and buying an apartment, including an interactive property map with search and filters.',
-          'Updated the online mortgage calculator to support new subsidized interest rates and purchase terms.',
-          'Configured server-side rendering (SSR) and contributed to SEO improvements. The website reached the top 3 for target search queries.',
           'Extracted the mortgage calculator and the property map into shared npm packages and micro-frontends reused across several repositories.',
+          'Contributed to the pik.ru redesign; developed the interactive property map across all residential complexes with search, filters and layers for infrastructure and nearby places.',
+          'Updated the mortgage calculator to support new subsidized interest rates and purchase terms.',
+          'Configured server-side rendering (SSR) and contributed to SEO improvements; pik.ru reached and held the top 3 for target search queries for the first time.',
+        ],
+      },
+      {
+        company: 'ORCA.codes',
+        role: 'Middle Frontend Developer',
+        dates: 'Nov 2023 – Mar 2024',
+        tag: 'Part-time',
+        summary: 'Frontend development for a dental equipment marketplace.',
+        bullets: [
+          'Built the interfaces and product functionality of a dental equipment marketplace from scratch.',
         ],
       },
       {
         company: 'GELSTER',
         role: 'Web Developer',
-        dates: 'Jul 2019 — May 2021',
+        dates: 'Jul 2019 – May 2021',
         tag: '',
-        summary:
-          'Sole developer on the team, responsible for websites and internal tools.',
+        summary: 'Sole developer for websites and internal tools.',
         bullets: [
-          'Built a new website for product selection and purchase enquiries.',
-          'Redesigned the existing website and added new features.',
-          'Built a commercial proposal tool that let sales managers prepare proposals during the call with a client.',
+          'Built a commercial proposal tool that let sales managers prepare proposals during the call with a client instead of afterwards.',
+          'Sole developer: built the corporate website for product selection and purchase enquiries and redesigned the existing site.',
         ],
       },
     ],
@@ -208,7 +207,8 @@ export const content = {
       },
     ],
     stackTitle: 'Technical skills',
-    stackNote: 'Frontend is my main focus. I also build backend services and integrate AI. I use Claude Code and OpenAI Codex to explore code, fix bugs and develop features.',
+    stackNote:
+      'My core stack is React, TypeScript and Next.js. I also build Go APIs and integrate LLM features in personal projects.',
     groups: [
       'Frontend',
       'State & data',
@@ -226,7 +226,7 @@ export const content = {
       'Russian — native · English — B1, working proficiency: written communication, calls, technical documentation',
     contactTitle: 'Get in touch',
     contactText:
-      'For frontend, fullstack and AI product development opportunities, contact me by email or Telegram.',
+      'For frontend engineering opportunities, reach me by email or Telegram.',
     copy: 'Copy email',
     copied: 'Email copied',
     privacy: 'Analytics',
@@ -238,13 +238,13 @@ export const content = {
   ru: {
     name: 'Дмитрий Шамаль',
     seoDescription:
-      'Дмитрий Шамаль — Senior Frontend / Fullstack Developer. 7+ лет во frontend: React, TypeScript, Telegram Mini Apps. Интеграция AI/LLM в продукты; Go, Python, NestJS, SQL, PostgreSQL.',
+      'Дмитрий Шамаль — Senior Frontend Engineer. Более 7 лет в коммерческой frontend-разработке. React, TypeScript, Next.js, архитектура интерфейсов, производительность и техническое лидерство.',
     nav: ['Опыт', 'Проекты', 'Свои проекты', 'Стек', 'Контакты'],
-    role: 'Senior Frontend / Fullstack Developer',
+    role: 'Senior Frontend Engineer',
     location: 'Санкт-Петербург, Россия',
     headline: ['Создаю интерфейсы.', 'Развиваю продукты.'],
     intro:
-      'Разрабатываю веб-продукты. Собираю интерфейсы, серверную логику и AI в работающие приложения.',
+      'Разрабатываю веб-продукты на React, TypeScript и Next.js. Проектирую архитектуру интерфейсов и довожу приложения от первых компонентов до публичного запуска.',
     email: 'Связаться',
     cv: 'Скачать резюме',
     cvHint: 'PDF на русском',
@@ -252,9 +252,9 @@ export const content = {
     aboutCard: {
       label: 'Обо мне',
       experience:
-        'Больше 7 лет во frontend. За это время работал над сервисами поиска жилья, маркетплейсами и играми.',
+        'Более 7 лет коммерческого опыта во frontend. Работал над поиском недвижимости на pik.ru, маркетплейсами и многопользовательскими играми.',
       approach:
-        'Беру на себя frontend от архитектуры до релиза, помогаю команде улучшать существующий код. В своих проектах разрабатываю backend на Go и Python. Также работаю с NestJS, знаю основы PostgreSQL.',
+        'В зависимости от продукта руководил frontend-командой из 2–3 человек или самостоятельно отвечал за весь frontend.',
       link: 'Подробнее об опыте',
     },
     exp: 'Опыт работы',
@@ -263,54 +263,52 @@ export const content = {
     jobs: [
       {
         company: 'Open Builders',
-        role: 'Senior Frontend Developer',
-        dates: 'Май 2024 — настоящее время',
-        tag: 'Сейчас',
+        role: 'Senior Frontend Engineer',
+        dates: 'май 2024 – ноябрь 2026',
+        tag: '',
         summary:
-          'Разрабатываю Telegram Mini Apps в экосистеме TON с аудиторией до 200–300 тыс. активных пользователей в неделю. В одних проектах руковожу frontend-командой из 2–3 человек, в других работаю единственным frontend-разработчиком.',
+          'Руководил frontend-командами из 2–3 человек или самостоятельно отвечал за весь frontend продукта. Разрабатывал Telegram Mini Apps в экосистеме TON, в том числе продукты с аудиторией 200–300 тыс. активных пользователей в неделю.',
         bullets: [
-          'Инициировал и разработал React/TypeScript UI Kit: переиспользуемые компоненты, темизация, Storybook и публикация npm-пакета. Внедрил библиотеку в Collab Tool.',
-          'Самостоятельно разрабатывал frontend нескольких приложений с нуля и продолжал работу над существующими продуктами. Переносил нагруженную логику на клиент, когда мощностей backend не хватало, например расчёт наград в реальном времени в Earn.',
-          'Проводил code review и оценивал технические решения коллег. Перерабатывал существующие приложения при смене бизнес-модели.',
-          'Интегрировал TON, кошельки и смарт-контракты, в том числе прямое взаимодействие с блокчейном без backend API. Разработал лендинг экосистемы Telegram Tools и сайт компании Open Builders.',
-        ],
-      },
-      {
-        company: 'ORCA.codes',
-        role: 'Middle Frontend Developer',
-        dates: 'Ноябрь 2023 — март 2024',
-        tag: 'Part-time',
-        summary:
-          'Frontend-разработка маркетплейса стоматологического оборудования.',
-        bullets: [
-          'С нуля разработал интерфейсы и продуктовую функциональность маркетплейса.',
+          'Самостоятельно разрабатывал frontend нескольких приложений с нуля: архитектуру, интерфейсы, управление состоянием. Работал над несколькими проектами и выпускал их к публичным запускам.',
+          'Инициировал React/TypeScript UI Kit с темизацией и Storybook, опубликовал npm-пакет, внедрил в Collab Tool.',
+          'Ревьюил merge requests во frontend-команде; перерабатывал приложения при смене бизнес-модели.',
+          'Интегрировал TON-кошельки и смарт-контракты, в том числе прямое взаимодействие с блокчейном без backend API.',
+          'В Earn самостоятельно разработал frontend продукта с аудиторией около 100 тыс. пользователей. Перенёс посекундный расчёт наград на клиент с учётом позиции в рейтинге и баланса кошелька.',
         ],
       },
       {
         company: 'ПИК Digital',
         role: 'Middle Frontend Developer',
-        dates: 'Май 2021 — май 2024',
+        dates: 'май 2021 – май 2024',
         tag: '',
         summary:
-          'Участвовал в разработке крупного веб-приложения для поиска, выбора и покупки недвижимости.',
+          'Крупная платформа для поиска, выбора и покупки недвижимости (pik.ru); frontend-команда из 5–6 человек. React, Next.js, TypeScript, Redux.',
         bullets: [
-          'Участвовал в редизайне pik.ru и расширял возможности клиентов при выборе и покупке квартиры, включая интерактивную карту объектов с поиском и фильтрацией.',
-          'Обновлял онлайн-калькулятор ипотеки с учётом новых льготных ставок и условий покупки.',
-          'Настраивал серверный рендеринг (SSR) и участвовал в SEO-оптимизации. Сайт вышел в топ-3 по целевым поисковым запросам.',
           'Вынес ипотечный калькулятор и карту в общие npm-пакеты и микрофронтенды, которые переиспользуются в нескольких репозиториях.',
+          'Участвовал в редизайне pik.ru; развивал интерактивную карту объектов по всем ЖК с поиском, фильтрами и слоями инфраструктуры и мест поблизости.',
+          'Обновил калькулятор ипотеки под новые льготные ставки и условия покупки.',
+          'Настраивал серверный рендеринг (SSR) и участвовал в SEO-оптимизации; pik.ru впервые вышел и закрепился в топ-3 по целевым поисковым запросам.',
+        ],
+      },
+      {
+        company: 'ORCA.codes',
+        role: 'Middle Frontend Developer',
+        dates: 'ноябрь 2023 – март 2024',
+        tag: 'Part-time',
+        summary: 'Маркетплейс стоматологического оборудования.',
+        bullets: [
+          'С нуля разработал интерфейсы и продуктовую функциональность маркетплейса стоматологического оборудования.',
         ],
       },
       {
         company: 'GELSTER',
         role: 'Web Developer',
-        dates: 'Июль 2019 — май 2021',
+        dates: 'июль 2019 – май 2021',
         tag: '',
-        summary:
-          'Единственный разработчик в команде: отвечал за сайты и внутренние инструменты.',
+        summary: 'Единственный разработчик сайтов и внутренних инструментов.',
         bullets: [
-          'Разработал новый сайт для выбора товаров и оформления заявки на покупку.',
-          'Выполнил редизайн существующего сайта и добавил новые функции.',
-          'Создал инструмент для коммерческих предложений: менеджеры стали готовить КП прямо во время разговора с клиентом.',
+          'Создал инструмент для коммерческих предложений: менеджеры стали готовить КП прямо во время разговора с клиентом, а не после.',
+          'Единственный разработчик: разработал сайт для выбора товаров и заявок на покупку, выполнил редизайн существующего сайта.',
         ],
       },
     ],
@@ -445,7 +443,8 @@ export const content = {
       },
     ],
     stackTitle: 'Технические навыки',
-    stackNote: 'Основной опыт во frontend. Дополнительно разрабатываю backend и подключаю AI. Использую Claude Code и OpenAI Codex для разбора кода, исправления ошибок и разработки фич.',
+    stackNote:
+      'Основной стек — React, TypeScript и Next.js. В собственных проектах также разрабатываю API на Go и интегрирую LLM.',
     groups: [
       'Frontend',
       'Состояние и данные',
@@ -462,7 +461,7 @@ export const content = {
       'Русский — родной · Английский — B1, рабочий уровень: переписка, созвоны, техническая документация',
     contactTitle: 'Связаться со мной',
     contactText:
-      'По поводу frontend- и fullstack-вакансий и продуктов с AI пишите на почту или в Telegram.',
+      'По поводу вакансий во frontend-разработке пишите на почту или в Telegram.',
     copy: 'Скопировать email',
     copied: 'Email скопирован',
     privacy: 'Аналитика',
@@ -476,8 +475,8 @@ export const stack = [
   [
     'React',
     'TypeScript',
-    'JavaScript',
     'Next.js',
+    'JavaScript',
     'Vue.js',
     'Vite',
     'HTML & CSS',
