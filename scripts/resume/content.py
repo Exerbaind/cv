@@ -89,10 +89,10 @@ EN = {'lang': 'en',
                'AI-powered media search and recommendations for films, series and videos across platforms: '
                'search by title, ask the AI assistant or get a random pick. React, TypeScript, Go, PWA. '
                'vecherly.online'),
-              ('Sumnio (in development)',
-               'Reader combining Telegram, YouTube and websites. Built a Go HTTP API with authentication, '
+              ('Sumnio',
+               'Launched a news aggregator for Telegram, YouTube and RSS. Users customize their feeds with spaces and filters to read news on their own terms. Built a Go HTTP API with authentication, '
                'source sync and SQLite storage. Integrated DeepSeek for post classification, filtering and '
-               'digests, with result caching and token usage tracking. Vue 3, TypeScript, PWA.'),
+               'digests, with result caching and token usage tracking. Vue 3, TypeScript, PWA. sumnio.app'),
               ('ShareAny',
                'Built a Python/aiogram bot that downloads media from links and sends it to Telegram chats, '
                'including via inline mode. Added a SQLite cache of file_id, per-user rate limits and '
@@ -196,10 +196,10 @@ RU = {'lang': 'ru',
  'personal': [('Vecherly',
                'AI-поиск медиа и подбор фильмов, сериалов и видео с разных платформ: поиск по названию, '
                'AI-ассистент или случайный выбор. React, TypeScript, Go, PWA. vecherly.online'),
-              ('Sumnio (в разработке)',
-               'Читалка с общей лентой Telegram, YouTube и сайтов. Разработал HTTP API на Go: авторизацию, '
+              ('Sumnio',
+               'Запустил агрегатор новостей из Telegram, YouTube и RSS. Пользователи настраивают ленты под себя: создают пространства и фильтруют публикации, чтобы читать новости так, как им удобно. Разработал HTTP API на Go: авторизацию, '
                'синхронизацию источников и хранение в SQLite. Подключил DeepSeek для классификации постов, '
-               'фильтрации и сводок, добавил кэш результатов и учёт токенов. Vue 3, TypeScript, PWA.'),
+               'фильтрации и сводок, добавил кэш результатов и учёт токенов. Vue 3, TypeScript, PWA. sumnio.app'),
               ('ShareAny',
                'Разработал бота на Python/aiogram для скачивания медиа по ссылкам и отправки в чаты '
                'Telegram, в том числе через inline-режим. Добавил кэш file_id в SQLite, ограничения '

@@ -7,7 +7,7 @@ import { useMediaQuery } from '@/hooks/useMediaQuery'
 
 import '@/components/Projects/Projects.css'
 
-type VideoSources = { mp4: string; webm: string; poster: string }
+type VideoSources = { mp4: string; webm?: string; poster: string }
 
 // Phones get a horizontal cut above the text; wider cards keep the vertical one beside it.
 function ProjectVideo({
@@ -31,7 +31,9 @@ function ProjectVideo({
         width={narrow ? 960 : 540}
         height={narrow ? 540 : 960}
       >
-        <source src={assetPath(source.webm)} type="video/webm" />
+        {source.webm && (
+          <source src={assetPath(source.webm)} type="video/webm" />
+        )}
         <source src={assetPath(source.mp4)} type="video/mp4" />
       </video>
     </div>
@@ -80,7 +82,7 @@ export function Projects({
                   <span className="small-mono">{p.type}</span>
                   <h3>
                     {p.name}
-                    {'soon' in p && p.soon && (
+                    {'soon' in p && p.soon === true && (
                       <span className="project-badge">
                         {localizedContent.soon}
                       </span>

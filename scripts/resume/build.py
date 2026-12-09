@@ -52,7 +52,7 @@ MUTED = colors.HexColor('#5b616e')
 ACCENT = colors.HexColor('#3f6212')
 LINE = colors.HexColor('#d5d8de')
 
-LINK_RE = re.compile(r'\b((?:t\.me|github\.com|vecherly\.online|dsham\.me|pik\.ru)(?:/[\w./-]*[\w/])?)')
+LINK_RE = re.compile(r'\b((?:t\.me|github\.com|vecherly\.online|sumnio\.app|dsham\.me|pik\.ru)(?:/[\w./-]*[\w/])?)')
 EMAIL_RE = re.compile(r'\b([\w.+-]+@[\w-]+\.[\w.]+)\b')
 
 
